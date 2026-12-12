@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Blocks commits that contain API keys or tokens. Enable once per clone with:
+#   git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/check-secrets.sh" --staged

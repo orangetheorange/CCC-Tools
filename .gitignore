@@ -1,1 +1,47 @@
+# --- Secrets: never commit these -------------------------------------------
+# The app keeps keys/tokens in the macOS/iOS Keychain, never in files.
+.env
+.env.*
+*.secret
+*.secrets
+secrets.*
+credentials*.json
+*.pem
+*.key
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
+
+# --- Xcode -----------------------------------------------------------------
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+ExportOptions*.plist
+
+# --- Release output --------------------------------------------------------
 dist/
+*.dmg
+
+# --- macOS / editors -------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+*.swp
+
+# --- Local tooling ---------------------------------------------------------
+.build/
+.swiftpm/
+__pycache__/
+*.pyc
